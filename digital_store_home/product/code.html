@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>DesignStore - Premium UI Kits &amp; eBooks</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#258cf4",
+                        "background-light": "#f5f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+    <div class="relative flex min-h-screen flex-col">
+        <!-- Navigation -->
+        <header
+            class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+            <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+                <div class="flex items-center gap-3">
+                    <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary text-white">
+                        <span class="material-symbols-outlined">layers</span>
+                    </div>
+                    <h2 class="text-xl font-bold tracking-tight">DesignStore</h2>
+                </div>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a class="text-sm font-semibold hover:text-primary transition-colors"
+                        href="../home/code.html">Home</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors"
+                        href="../product/code.html">Product</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors"
+                        href="../review/code.html">Review</a>
+
+                </nav>
+                <div class="flex items-center gap-3">
+                    <button
+                        class="flex items-center justify-center rounded-lg p-2 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                    </button>
+                    <button
+                        class="flex items-center justify-center rounded-lg p-2 hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
+                        <span class="material-symbols-outlined">person</span>
+                    </button>
+                    <div
+                        class="h-10 w-10 overflow-hidden rounded-full border-2 border-primary/20 bg-slate-200 dark:bg-slate-800">
+                        <img class="h-full w-full object-cover" data-alt="User profile avatar photo"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUnalytMjG4lSmQKBCTzOxjeKMkRGHVBPZTEwPWYeZD72SjcmlboTDZmOca-gIq-Ie4ccMAn0pKMQMpkQzPctdpHbN3ZpYKlxl3sIKTTzrryVYrWL3-VIVrFXELpC9W8NGkKZVb9hr1d5cEgUPFOS324Yjv5DoG17glXqJq8jUH3HfumHeGnE2zINl04uP5lg08pF3jCxtZFutgQU1VzgIFuG961P4SoUsdWWKmfaxnudWhaY18yKNWW3P2xYOnO0GiLr9E357a0M" />
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="flex-grow">
+            <!-- Hero Section -->
+            <section class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:items-center">
+                    <div class="order-2 lg:order-1 flex flex-col gap-6">
+                        <div
+                            class="inline-flex w-fit items-center gap-2 rounded-full bg-primary/10 px-3 py-1 text-xs font-bold text-primary">
+                            <span class="material-symbols-outlined text-sm">bolt</span>
+                            JUST UPDATED V2.0
+                        </div>
+                        <h1 class="text-4xl font-black leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+                            Modern SaaS <span class="text-primary">UI Kit</span> for Figma
+                        </h1>
+                        <p class="text-lg text-slate-600 dark:text-slate-400">
+                            The most comprehensive design system for building high-converting SaaS landing pages and
+                            complex dashboards. 150+ components and 50+ ready-to-use screens.
+                        </p>
+                        <div class="flex flex-wrap items-center gap-4">
+                            <button
+                                class="flex items-center justify-center gap-2 rounded-xl bg-primary px-8 py-4 text-lg font-bold text-white shadow-lg shadow-primary/25 hover:opacity-90 transition-all">
+                                Download Now — $49
+                            </button>
+                            <button
+                                class="flex items-center justify-center gap-2 rounded-xl border-2 border-slate-200 dark:border-slate-800 px-8 py-4 text-lg font-bold hover:bg-slate-50 dark:hover:bg-slate-900 transition-all">
+                                Live Preview
+                            </button>
+                        </div>
+                        <div class="flex items-center gap-4 text-sm text-slate-500">
+                            <div class="flex -space-x-2">
+                                <img class="h-8 w-8 rounded-full border-2 border-background-light"
+                                    data-alt="Customer face photo circle 1"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6jPv85YvuGAVx6P75rrnE9CMmIDtRMJ5Wl4gN5Kvt3RRDflBr7n9K90o5hVN7ipsK3YCT52FkB9EQLtghGbDxdjahdbd2CXSxtmhM6zNZv5nFZr8Nm02b92lHBlQBaelvFZTyETZqMRF3z3ADiFxHzL8W1xYMPZVNTN5XFURTDQed8DvIugY2KKPdypx_laiFFsFuN7CARuXw17_GJl7cYSn_wj-jk1UDPlAcGAUT8mGLgtbhOVAwh2CU88AdwU5_R0mkbcR2q14" />
+                                <img class="h-8 w-8 rounded-full border-2 border-background-light"
+                                    data-alt="Customer face photo circle 2"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZTgNccq7TdMPk-Njizf4MtHVKds7LkLODaMW4EzpBoxdjS5icBR8Jj8emS5KjqqYVdx5eQQuBsem9_VIQMAfEg3NqVzYWx0N-ZrDXelxlbsRBtlSubpi_EhDLSVKKx0lZtKkkHyLKRiH5r5rY2zmosevi3IIQiihcL6A_NNAppWsFWd4dlLmrCiGsYnoazo6PQIY0EaOmXTHWUQW3S-3bNQ4JGACUJMs3UsWVbwaL-rOvgyB1odQW5eigCtk5BSlVhlsdHzINEnE" />
+                                <img class="h-8 w-8 rounded-full border-2 border-background-light"
+                                    data-alt="Customer face photo circle 3"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6WQnR6fxVW_UeWY6TpUljuyBwVFOsmD-hmxmRn0TrBAuYRLI-UWJHF240rUbGc3UDfgQngc7R-Q31VB9EzokwVfD21p7TLTgyHR_ceQVjNcLrwHoynhsYEcA9s65yohi_4GraQKil2I7tx4Yrs1gwCGbhRMz94g5WPiKOKNfS-wdx5TEISsejrz2q8eS-n62N2Y5jl8yEfnQSir1OMNXCQC2F8Or5y46oVz_VxDraxTqcRFeYiSHjfPbotVqxA9PQ5nsWZaWdBTI" />
+                            </div>
+                            <span>Joined by 2,500+ designers</span>
+                        </div>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <div
+                            class="relative overflow-hidden rounded-2xl bg-primary/5 p-4 ring-1 ring-slate-200 dark:ring-slate-800">
+                            <div class="aspect-video w-full overflow-hidden rounded-xl bg-white shadow-2xl">
+                                <div class="h-full w-full bg-cover bg-center"
+                                    data-alt="Main preview of the UI kit showing dashboard screens"
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGeQQTS6h54FNazKArq5lr1ZP75uobnt3J_vSXyxGVw16C7NMwOT0Du134m17acXp2RIsZyRVKCFg6sf9kBGgn36b_avNzhtoBflOuhNsvKn9Mzjy916EuZmweThNDwRFluxC0hpiSwStok_Rcuhvgc3mBCWx8Dl1DRc-pSVbR8hqdzvFn2eHh-0L0RRKbA8JBvFPYdYOp-dph5Vs8VOeLmmrET1uA6vaxhAA4OMoYRntSfxcMaglJoO1IRhTsQrG2Ahxwg_wgGuw");'>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Preview Gallery -->
+            <section class="bg-white dark:bg-slate-900 py-16">
+                <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                    <div class="mb-10 flex items-center justify-between">
+                        <h3 class="text-2xl font-bold tracking-tight">Component Previews</h3>
+                        <div class="flex gap-2">
+                            <button
+                                class="rounded-full border border-slate-200 p-2 hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-800">
+                                <span class="material-symbols-outlined">chevron_left</span>
+                            </button>
+                            <button
+                                class="rounded-full border border-slate-200 p-2 hover:bg-slate-50 dark:border-slate-800 dark:hover:bg-slate-800">
+                                <span class="material-symbols-outlined">chevron_right</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                        <div class="group relative overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800">
+                            <div class="aspect-[4/3] w-full bg-cover bg-center transition-transform group-hover:scale-105"
+                                data-alt="Clean mobile app UI screen designs"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5awcgk1LZ-5_kM-e6lmJwAqdMYAU7gpKKiy1-RbML_QKCCKfGy19foTexUnEzj0v_M0bpmn6TdoEs1YoOwn-C_dRoxbc5eIRIWP8Xjt85EWt_icOTrQoF6GSmcTsYsYaqKz9XLG-sEjvGvLboDpuovnCppWhS034vivzOncv32N02Lb7T459jXSWuFUtbCHfjWp8WmwY3riKk8xfUuQ2KqZ3Kb6VvIXWXZJK94HTQQx9b36cUGH_4-4fm3Cu-TbvAowv9jCR1rdM");'>
+                            </div>
+                        </div>
+                        <div class="group relative overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800">
+                            <div class="aspect-[4/3] w-full bg-cover bg-center transition-transform group-hover:scale-105"
+                                data-alt="Desktop dashboard layout with charts and maps"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuATqz530in8k3xz9Gk5IVH6Dx0vnqx81t14f6aB_QQpdnla56QsPzjrdpYyHGANRkTME07EXUkTLyxPc2Cv7acmMGzP0W_dUIM93EtKOuvwC2cOCjisllVyRE3QdgLdBVvdDw9mCgqZZQNwxhmnKVAT0HTBRY3w2cplUNEBN0dPnIo1v02ObHjVFquhz45nJ282-HyBnFzRnLHmsdl7bk4ZhkdSXPqWkeiwrWCMz0dJ93iq0ZRQWT_Bql3Jei82JqkSFfCImerr-BQ");'>
+                            </div>
+                        </div>
+                        <div class="group relative overflow-hidden rounded-xl bg-slate-100 dark:bg-slate-800">
+                            <div class="aspect-[4/3] w-full bg-cover bg-center transition-transform group-hover:scale-105"
+                                data-alt="Marketing landing page section examples"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDJ86yL8joVUZ2XsMWj2IOQl66Tl_eWG-53ARNhEA36LhPWgI32kztNba_4Cs2kINMzMPbwASSEwa2k4HXaF_uJiUVxmVTkBg1KP9UO859p44kpmh-zAXRh7tBh7v_6MVXt4qDjh7Boai1URCoqw5FiZ1b1AGLcpv_XWwS63CVkG7kBFWbdq_jI_FsKMUIPtzHx5z8Psl47QTVKeck4lfF7dHGAhBNO1n1-zpMnDUl9YylVRtjZEopTPf_HOBTP41vjoKrpeNHTEz4");'>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Tabs Section -->
+            <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+                <div class="mb-8 border-b border-slate-200 dark:border-slate-800">
+                    <div class="flex gap-12">
+                        <button class="border-b-2 border-primary pb-4 text-sm font-bold text-primary">Overview</button>
+                        <button
+                            class="border-b-2 border-transparent pb-4 text-sm font-bold text-slate-500 hover:text-slate-900 dark:hover:text-slate-100">What's
+                            Included</button>
+                        <button
+                            class="border-b-2 border-transparent pb-4 text-sm font-bold text-slate-500 hover:text-slate-900 dark:hover:text-slate-100">License</button>
+                        <button
+                            class="border-b-2 border-transparent pb-4 text-sm font-bold text-slate-500 hover:text-slate-900 dark:hover:text-slate-100">Reviews</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 gap-12 lg:grid-cols-3">
+                    <div class="lg:col-span-2 space-y-12">
+                        <div>
+                            <h4 class="mb-4 text-2xl font-bold">What's Included</h4>
+                            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                                <div class="flex gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <div>
+                                        <p class="font-bold">150+ Design Components</p>
+                                        <p class="text-sm text-slate-500">Buttons, inputs, navbars, and cards.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <div>
+                                        <p class="font-bold">50+ Template Screens</p>
+                                        <p class="text-sm text-slate-500">Login, Dashboard, Profiles, Settings.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <div>
+                                        <p class="font-bold">Design System Documentation</p>
+                                        <p class="text-sm text-slate-500">Full guide on how to use typography and
+                                            colors.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4">
+                                    <span class="material-symbols-outlined text-primary">check_circle</span>
+                                    <div>
+                                        <p class="font-bold">Free Lifetime Updates</p>
+                                        <p class="text-sm text-slate-500">Get every future version for no extra cost.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="mb-4 text-2xl font-bold">License Information</h4>
+                            <div class="rounded-xl bg-slate-100 dark:bg-slate-900 p-6">
+                                <div class="flex flex-col gap-4">
+                                    <div class="flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-primary">gavel</span>
+                                        <div>
+                                            <p class="font-bold">Personal &amp; Commercial License</p>
+                                            <p class="text-sm text-slate-500">You can use this kit for unlimited
+                                                personal and commercial projects. Redistribution or reselling the kit as
+                                                a separate product is strictly prohibited.</p>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-4">
+                                        <span class="material-symbols-outlined text-primary">domain</span>
+                                        <div>
+                                            <p class="font-bold">Team License Available</p>
+                                            <p class="text-sm text-slate-500">For agencies and teams larger than 5
+                                                people, please contact us for a custom enterprise license quote.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-1">
+                        <div
+                            class="sticky top-24 space-y-6 rounded-2xl border border-slate-200 dark:border-slate-800 p-8 shadow-sm">
+                            <div>
+                                <p class="text-sm font-semibold text-slate-500 uppercase tracking-widest">Pricing</p>
+                                <div class="mt-2 flex items-baseline gap-2">
+                                    <span class="text-4xl font-black">$49.00</span>
+                                    <span class="text-slate-400 line-through">$89.00</span>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <button
+                                    class="w-full rounded-xl bg-primary py-4 font-bold text-white shadow-lg shadow-primary/20 hover:opacity-90 transition-opacity">
+                                    Add to Cart
+                                </button>
+                                <button
+                                    class="w-full rounded-xl bg-slate-900 py-4 font-bold text-white dark:bg-slate-100 dark:text-slate-900 hover:opacity-90 transition-opacity">
+                                    Buy Now
+                                </button>
+                            </div>
+                            <ul class="space-y-4 pt-4">
+                                <li class="flex items-center gap-3 text-sm font-medium">
+                                    <span class="material-symbols-outlined text-green-500">verified</span>
+                                    Secure checkout
+                                </li>
+                                <li class="flex items-center gap-3 text-sm font-medium">
+                                    <span class="material-symbols-outlined text-green-500">history</span>
+                                    30-day refund policy
+                                </li>
+                                <li class="flex items-center gap-3 text-sm font-medium">
+                                    <span class="material-symbols-outlined text-green-500">cloud_download</span>
+                                    Instant digital download
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-slate-950 py-12 text-slate-400">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
+                    <div class="col-span-2 flex flex-col gap-4">
+                        <div class="flex items-center gap-3 text-white">
+                            <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary">
+                                <span class="material-symbols-outlined text-sm">layers</span>
+                            </div>
+                            <h2 class="text-lg font-bold">DesignStore</h2>
+                        </div>
+                        <p class="max-w-xs text-sm leading-relaxed">
+                            Curating the world's best digital resources for designers and developers. Build faster,
+                            better, and more beautifully.
+                        </p>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 font-bold text-white">Products</h5>
+                        <ul class="space-y-2 text-sm">
+                            <li><a class="hover:text-primary" href="#">UI Kits</a></li>
+                            <li><a class="hover:text-primary" href="#">eBooks</a></li>
+                            <li><a class="hover:text-primary" href="#">Icon Sets</a></li>
+                            <li><a class="hover:text-primary" href="#">Mockups</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 font-bold text-white">Resources</h5>
+                        <ul class="space-y-2 text-sm">
+                            <li><a class="hover:text-primary" href="#">Documentation</a></li>
+                            <li><a class="hover:text-primary" href="#">License</a></li>
+                            <li><a class="hover:text-primary" href="#">Affiliates</a></li>
+                            <li><a class="hover:text-primary" href="#">Tutorials</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="mb-4 font-bold text-white">Connect</h5>
+                        <div class="flex gap-4">
+                            <a class="hover:text-primary" href="#"><span
+                                    class="material-symbols-outlined">public</span></a>
+                            <a class="hover:text-primary" href="#"><span
+                                    class="material-symbols-outlined">alternate_email</span></a>
+                            <a class="hover:text-primary" href="#"><span
+                                    class="material-symbols-outlined">chat</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 border-t border-slate-800 pt-8 text-center text-xs">
+                    © 2026 DesignStore. All rights reserved.
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
